@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../../../sist-emb"
+		},
+		{
+			"name": "Analizador",
+			"path": "."
+		}
+	],
+	"settings": {}
+}
